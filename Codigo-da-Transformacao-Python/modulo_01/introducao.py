@@ -1,0 +1,1 @@
+print("Olá, mundo! Bem-vindo ao módulo 1.")
